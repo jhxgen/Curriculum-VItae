@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jhogensy Tolentino — Web Developer</title>
+  <meta name="description" content="Portfolio and CV of Jhogensy Tolentino — Fullstack Web Developer, 15 years old, 6th year Technical Student in Informatics at Emma Balaguer de Vallejo." />
+  <style>
+    :root{
+      --bg:#05060a;
+      --panel:#0f1724;
+      --muted:#9aa4b2;
+      --accent1:#7c3aed;
+      --accent2:#06b6d4;
+      --glass: rgba(255,255,255,0.03);
+      --text:#e6eef6;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;font-family:Inter,system-ui,Arial,sans-serif;
+      background: radial-gradient(1000px 500px at 10% 10%, rgba(124,58,237,0.08), transparent),
+                  radial-gradient(900px 450px at 90% 90%, rgba(6,182,212,0.06), transparent),
+                  var(--bg);
+      color:var(--text);padding:28px;-webkit-font-smoothing:antialiased;
+    }
+
+    .container{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:320px 1fr;gap:22px;align-items:start}
+    @media(max-width:980px){.container{grid-template-columns:1fr;padding:18px}}
+
+    .sidebar{
+      background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.03);border-radius:12px;padding:20px;
+      box-shadow:0 10px 30px rgba(2,6,23,0.6);
+    }
+    .photo{width:110px;height:110px;border-radius:10px;overflow:hidden;margin:0 auto 12px;border:4px solid rgba(255,255,255,0.03);}
+    .photo img{width:100%;height:100%;object-fit:cover}
+
+    h1{font-size:20px;margin:8px 0 0;letter-spacing:0.5px}
+    .role{color:var(--muted);font-size:13px;margin-bottom:10px}
+
+    .contact-list{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+    .contact-item{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:13px}
+    .contact-item b{color:var(--text);font-weight:600}
+
+    .section-title{font-size:12px;color:var(--muted);text-transform:uppercase;margin-top:18px;margin-bottom:8px}
+    .refs{display:flex;flex-direction:column;gap:8px}
+
+    .panel{
+      background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.03);border-radius:12px;padding:18px;
+      box-shadow:0 10px 30px rgba(2,6,23,0.6);
+    }
+
+    .topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+    .kpi{padding:10px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);text-align:center;min-width:120px}
+    .kpi b{display:block;font-size:18px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .skill{background:rgba(255,255,255,0.02);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    .timeline{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+    .event{padding:12px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.02)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media(max-width:980px){.two-col{grid-template-columns:1fr}}
+
+    .controls{display:flex;gap:8px;align-items:center}
+    .btn{
+      padding:8px 12px;border-radius:10px;border:none;cursor:pointer;font-weight:600;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#021022;
+      box-shadow:0 8px 20px rgba(12,18,30,0.5);
+    }
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--text);padding:8px 12px;border-radius:10px}
+
+    [contenteditable]{outline:none}
+    .editable{background:rgba(255,255,255,0.01);padding:6px 8px;border-radius:8px}
+    .muted{color:var(--muted);font-size:13px}
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    .neon{position:relative}
+    .neon::after{content:'';position:absolute;inset:-1px;border-radius:12px;background:linear-gradient(90deg,rgba(124,58,237,0.2),rgba(6,182,212,0.15));filter:blur(14px);z-index:-1}
+    .center{text-align:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar neon">
+      <div class="center">
+      
+        <h1 contenteditable="true" class="editable">Jhogensy Tolentino</h1>
+        <div class="role" contenteditable="true">Fullstack Web Developer — 15 years old • Technical Student in Informatics</div>
+      </div>
+
+      <div class="section-title">Contact</div>
+      <div class="contact-list">
+        <div class="contact-item"><span class="muted">Phone:</span> <b contenteditable="true">+1 (809) 381-1519</b></div>
+        <div class="contact-item"><span class="muted">Email:</span> <b contenteditable="true">jhogensy.tolentino@example.com</b></div>
+        <div class="contact-item"><span class="muted">ID:</span> <b contenteditable="true">123456</b></div>
+        <div class="contact-item"><span class="muted">Address:</span> <b contenteditable="true">Santa Cecilia St, House 802</b></div>
+      </div>
+
+      <div class="section-title">References</div>
+      <div class="refs">
+        <div class="contact-item"><b contenteditable="true">Fatima Roperto Caro</b> — <span class="muted" contenteditable="true">+1 (809) 383-2815</span></div>
+        <div class="contact-item"><b contenteditable="true">Jhonny Tolentino Claro</b> — <span class="muted" contenteditable="true">+1 (829) 638-7836</span></div>
+      </div>
+
+      <div class="section-title">Education</div>
+      <div class="muted">
+        <div contenteditable="true" class="editable">6th Year Technical Degree in Informatics — Emma Balaguer de Vallejo School</div>
+        <div style="height:6px"></div>
+        <div contenteditable="true" class="editable">Fullstack Web Development Specialization — Self-taught Courses</div>
+      </div>
+      <div style="height:14px"></div>
+      <div class="center muted">Portfolio — editable directly on page</div>
+    </aside>
+
+    <main>
+      <div class="panel neon">
+        <div class="topbar">
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="width:56px;height:56px;border-radius:10px;background:linear-gradient(90deg,var(--accent1),var(--accent2));display:grid;place-items:center;font-weight:800">JT</div>
+            <div>
+              <div style="font-weight:700">Jhogensy Tolentino</div>
+              <div class="muted">Fullstack Web Developer • Technical Student</div>
+            </div>
+          </div>
+
+          <div class="controls">
+            <button id="themeToggle" class="ghost">Toggle Theme</button>
+            <button id="contactOpen" class="btn">Contact</button>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <div class="section-title">About Me</div>
+            <div class="muted" contenteditable="true" style="margin-top:8px;padding:10px;border-radius:8px;background:rgba(255,255,255,0.01)">
+              I'm a passionate fullstack web developer. Currently a 6th-year Technical Informatics student at Emma Balaguer de Vallejo School. I love creating responsive, high-performance web apps with clean UX.
+            </div>
+
+            <div style="margin-top:12px">
+              <div class="section-title">Skills</div>
+              <div class="skills">
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">TypeScript</div>
+                <div class="skill">React</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">Express</div>
+                <div class="skill">MySQL</div>
+                <div class="skill">Git</div>
+              </div>
+            </div>
+
+            <div style="margin-top:12px">
+              <div class="section-title">Languages</div>
+              <div class="muted">Spanish (Native) • English (Intermediate) • Portuguese (Basic)</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="section-title">Experience</div>
+            <div class="timeline">
+              <div class="event">
+                <div style="font-weight:700">2024 — Customer Service</div>
+                <div class="muted">Worked in customer service at <span contenteditable="true" class="editable">CEDECORP SYSTEM</span> from 2022 to 2025.</div>
+              </div>
+              <div class="event">
+                <div style="font-weight:700">2025 — Fullstack Development Courses</div>
+                <div class="muted">Completed online courses focused on APIs and SPAs using Node and React.</div>
+              </div>
+              <div class="event">
+                <div style="font-weight:700">Personal & School Projects</div>
+                <div class="muted">Portfolio SPA, School Grades System (Node + MySQL), Discord Bot (moderation), and small Canvas games.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px">
+          <div class="section-title">Featured Projects</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px">
+            <div style="padding:12px;border-radius:10px;background:var(--glass)">
+              <div style="font-weight:700">Web Portfolio</div>
+              <div class="muted" style="margin-top:6px">Responsive SPA with animations and routing.</div>
+              <div style="margin-top:8px" class="muted">Tech: React, TypeScript, CSS</div>
+            </div>
+            <div style="padding:12px;border-radius:10px;background:var(--glass)">
+              <div style="font-weight:700">Grades System</div>
+              <div class="muted" style="margin-top:6px">Node + MySQL API for managing student grades.</div>
+              <div style="margin-top:8px" class="muted">Tech: Node, Express, MySQL</div>
+            </div>
+            <div style="padding:12px;border-radius:10px;background:var(--glass)">
+              <div style="font-weight:700">Discord Bot</div>
+              <div class="muted" style="margin-top:6px">Moderation and anti-link system with warnings.</div>
+              <div style="margin-top:8px" class="muted">Tech: Discord.js, JavaScript</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel neon" style="margin-top:14px" id="contactPanel">
+        <div class="section-title">Contact</div>
+        <div class="muted" style="margin-top:6px">Have a project or question? Send me a message and I'll reply soon.</div>
+
+        <form id="contactForm" style="margin-top:12px;display:grid;gap:8px">
+          <input id="name" placeholder="Your name" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit" />
+          <input id="email" placeholder="Your email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit" />
+          <textarea id="message" placeholder="Message" rows="4" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit"></textarea>
+          <div style="display:flex;gap:8px">
+            <button type="submit" class="btn">Send Message</button>
+            <button type="button" id="resetForm" class="ghost">Clear</button>
+          </div>
+          <div id="formMsg" class="muted"></div>
+        </form>
+      </div>
+
+      <footer>© <span id="year"></span> Jhogensy Tolentino — Web Developer</footer>
+    </main>
+  </div>
+
+  <script id="ts-code" type="application/typescript">
+    const yearEl = document.getElementById('year') as HTMLElement;
+    yearEl.textContent = String(new Date().getFullYear());
+
+    const themeToggle = document.getElementById('themeToggle') as HTMLButtonElement;
+    let isDark = true;
+    themeToggle.addEventListener('click', () => {
+      if(isDark){
+        document.documentElement.style.setProperty('--bg', '#f6f8fb');
+        document.documentElement.style.setProperty('--panel', '#ffffff');
+        document.documentElement.style.setProperty('--muted', '#475569');
+        document.documentElement.style.setProperty('--text', '#0b1220');
+        document.documentElement.style.setProperty('--accent1', '#0ea5e9');
+        document.documentElement.style.setProperty('--accent2', '#9333ea');
+      } else {
+        document.documentElement.style.setProperty('--bg', '#05060a');
+        document.documentElement.style.setProperty('--panel', '#0f1724');
+        document.documentElement.style.setProperty('--muted', '#9aa4b2');
+        document.documentElement.style.setProperty('--text', '#e6eef6');
+        document.documentElement.style.setProperty('--accent1', '#7c3aed');
+        document.documentElement.style.setProperty('--accent2', '#06b6d4');
+      }
+      isDark = !isDark;
+    });
+
+    const contactForm = document.getElementById('contactForm') as HTMLFormElement;
+    const nameInput = document.getElementById('name') as HTMLInputElement;
+    const emailInput = document.getElementById('email') as HTMLInputElement;
+    const messageInput = document.getElementById('message') as HTMLTextAreaElement;
+    const formMsg = document.getElementById('formMsg') as HTMLElement;
+    const resetBtn = document.getElementById('resetForm') as HTMLButtonElement;
+
+    function isValidEmail(email: string): boolean {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    contactForm.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      const name = (nameInput.value || '').trim();
+      const email = (emailInput.value || '').trim();
+      const msg = (messageInput.value || '').trim();
+      if(name.length < 2){
+        formMsg.textContent = 'Name too short.';
+        return;
+      }
+      if(!isValidEmail(email)){
+        formMsg.textContent = 'Invalid email.';
+        return;
+      }
+      if(msg.length < 6){
+        formMsg.textContent = 'Message too short.';
+        return;
+      }
+      formMsg.style.color = '#9ef08b';
+      formMsg.textContent = 'Message sent — thank you!';
+      setTimeout(() => {
+        contactForm.reset();
+        formMsg.style.color = '';
+        formMsg.textContent = '';
+      }, 1600);
+    });
+
+    resetBtn.addEventListener('click', () => {
+      contactForm.reset();
+      formMsg.textContent = '';
+    });
+
+    const contactOpen = document.getElementById('contactOpen') as HTMLButtonElement;
+    contactOpen.addEventListener('click', () => {
+      (document.getElementById('name') as HTMLInputElement).focus();
+      window.scrollTo({top: document.getElementById('contactForm')!.getBoundingClientRect().top + window.scrollY - 60, behavior: 'smooth'});
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/typescript@5.4.2/lib/typescript.js"></script>
+  <script>
+    // Inline TypeScript transpile
+    const tsCode = document.getElementById("ts-code").textContent;
+    const jsCode = window.ts.transpile(tsCode);
+    new Function(jsCode)();
+  </script>
+</body>
+</html>
